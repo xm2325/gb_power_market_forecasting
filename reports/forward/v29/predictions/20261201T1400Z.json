@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 84,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 7,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "b56c58abbbb330c28bc94dc477e00da72ca73203",
+  "decision_time_utc": "2026-12-01T11:52:50.663690+00:00",
+  "effective_lead_minutes": 127.15560516666666,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 205.7,
+    "ridge_consensus": 156.84581029452715,
+    "ridge_delay_safe": 156.84581029452715,
+    "ridge_direction_veto": 156.84581029452715
+  },
+  "freeze_completed_utc": "2026-12-01T11:52:54.465175+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "46640561852",
+  "input_end_exclusive_utc": "2026-12-01T10:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 53.99439483333333,
+  "neso_selected_publication_utc": "2026-12-01T10:58:51+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "6f20ecd0c7a62863625bd87f0bed045420d012299b8276c47f3c6b04970aeee6",
+    "elexon_snapshot_sha256": "722c1ec2ffc5c1e8cad192912b3e4d00cc7a47400e9869d0f0cca19c5e62d7a7",
+    "neso_manifest_sha256": "77a527f3807f4edaef807c7323cc7bb67c964bc789efbca1185cf0d67978f7dd",
+    "neso_snapshot_sha256": "37182a9e8c591665bf048c2d8e457f94f8b3c832890143ba1e850af519dfddeb"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-01T14:00:00+00:00"
+}
