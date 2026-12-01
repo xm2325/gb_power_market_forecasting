@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 79,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 7,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "26b2404b5aa6611a9cacd752d8139c683d490099",
+  "decision_time_utc": "2026-12-01T17:53:00.095306+00:00",
+  "effective_lead_minutes": 126.99841156666666,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 182.87,
+    "ridge_consensus": 152.47099534699657,
+    "ridge_delay_safe": 152.47099534699657,
+    "ridge_direction_veto": 152.47099534699657
+  },
+  "freeze_completed_utc": "2026-12-01T17:53:02.881844+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "46708192510",
+  "input_end_exclusive_utc": "2026-12-01T16:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 52.734921766666666,
+  "neso_selected_publication_utc": "2026-12-01T17:00:16+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "bba938e885c5d6a9ebe1b58a52de591812685b3b22a06e940adebfc0b37f4f49",
+    "elexon_snapshot_sha256": "7b6aae93780333deb851007e8aa20a991856be469f91094f471d4831a5887d7e",
+    "neso_manifest_sha256": "e62710970c496fb61c7880f31586021c7b0474f8d92b2f158477c25ec858ee81",
+    "neso_snapshot_sha256": "0c4e89edae57fc3e9e1c2295ba925f994f80fcaafb7051e8c89c2236d08eca62"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-01T20:00:00+00:00"
+}
