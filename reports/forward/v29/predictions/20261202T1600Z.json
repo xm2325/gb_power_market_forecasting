@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 71,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 7,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "e676d89eb46b8c4e3bf17420af70327850dabc74",
+  "decision_time_utc": "2026-12-02T13:30:29.536712+00:00",
+  "effective_lead_minutes": 149.50772146666668,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 199.91,
+    "ridge_consensus": 194.67900822414447,
+    "ridge_delay_safe": 194.67900822414447,
+    "ridge_direction_veto": 194.67900822414447
+  },
+  "freeze_completed_utc": "2026-12-02T13:30:35.817991+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "46892050760",
+  "input_end_exclusive_utc": "2026-12-02T12:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 29.958945200000002,
+  "neso_selected_publication_utc": "2026-12-02T13:00:32+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "83269ddcf3245cf3d9792cbef3a6931d21da0ed86389e7ae16f77453029ceae0",
+    "elexon_snapshot_sha256": "a3524c59388084ae9fec9841fc945199b0dfd48d14756642c0de1c1dbde3c465",
+    "neso_manifest_sha256": "3a97544d9986e26d77f1189e4154dd1035706b2a6f8cdd9a5ee2eeadb819ec36",
+    "neso_snapshot_sha256": "a656ad36547b50472094753b2b8760a7581a3e7073e2c014efe23fa6678a43f3"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-02T16:00:00+00:00"
+}
