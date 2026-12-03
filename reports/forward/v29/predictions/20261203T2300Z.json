@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 67,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 7,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "46c2e06b57a7c5d7f029d109c81dbd0f6302ab1f",
+  "decision_time_utc": "2026-12-03T20:54:18.721219+00:00",
+  "effective_lead_minutes": 125.68797968333334,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 209.87999999999997,
+    "ridge_consensus": 274.94212553507793,
+    "ridge_delay_safe": 274.94212553507793,
+    "ridge_direction_veto": 274.94212553507793
+  },
+  "freeze_completed_utc": "2026-12-03T20:54:24.868086+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "47200768355",
+  "input_end_exclusive_utc": "2026-12-03T19:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 54.59535365,
+  "neso_selected_publication_utc": "2026-12-03T19:59:43+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "4467a837e97277b9e239d418565399644dde39bdfbf23549d9ad66ef2bdc2507",
+    "elexon_snapshot_sha256": "6a4ab00733af0057804a952e06723ce34c7cbb12923a538da12d79f4ce6cadd5",
+    "neso_manifest_sha256": "0724e00dd16231766ccb4cf64f3ec6113543fc09d41d799e9792eb406a016e6d",
+    "neso_snapshot_sha256": "d9c961d682ba1602d8b0690e87ee71320cb21d2eb858ea5c7373880e84e5b7fe"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-03T23:00:00+00:00"
+}
