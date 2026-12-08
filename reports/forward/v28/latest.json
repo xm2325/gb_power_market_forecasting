@@ -4,40 +4,40 @@
   ],
   "all": {
     "mae_gbp_mwh": {
-      "consensus": 32.62367206364866,
-      "direction_veto": 32.595981735247996,
-      "previous_day": 32.32198007721948
+      "consensus": 32.62714170198818,
+      "direction_veto": 32.59430019903951,
+      "previous_day": 32.32040217250041
     },
     "mean_paired_gain_vs_previous_day_gbp_mwh": {
-      "consensus": -0.30169198642918504,
-      "direction_veto": -0.2740016580285206
+      "consensus": -0.3067395294877721,
+      "direction_veto": -0.27389802653909984
     },
     "p95_abs_error_gbp_mwh": {
-      "consensus": 99.68500000000003,
-      "direction_veto": 100.17900000000006,
-      "previous_day": 102.36600000000006
+      "consensus": 99.66749999999996,
+      "direction_veto": 100.15349999999997,
+      "previous_day": 102.33399999999995
     },
-    "rows": 2643,
+    "rows": 2644,
     "signed_bias_gbp_mwh": {
-      "consensus": -0.9445558425043542,
-      "direction_veto": -1.9866996561851962,
-      "previous_day": -2.165262958758986
+      "consensus": -0.9283902026874716,
+      "direction_veto": -1.9753015095678794,
+      "previous_day": -2.1537972768532523
     },
     "win_rate_vs_previous_day": {
-      "consensus": 0.25198637911464244,
-      "direction_veto": 0.12750662126371548
+      "consensus": 0.2518910741301059,
+      "direction_veto": 0.12745839636913767
     }
   },
   "automatic_promotion": false,
   "claim_boundary": "Prospective scores only if prediction Git commit preceded target. This report is not a trading-PnL claim.",
   "daily_block_uncertainty": {
     "consensus": {
-      "blocks": 59,
+      "blocks": 60,
       "evidence_class": "DESCRIPTIVE_PROSPECTIVE_UNCERTAINTY",
       "includes_zero": true,
       "interval95_gbp_mwh": [
-        -1.4394950414220253,
-        0.9800095974446261
+        -1.4329645797189718,
+        0.9836780640980518
       ],
       "method": "paired_UTC_day_block_bootstrap",
       "paired_gain_positive_means_challenger_better": true,
@@ -45,12 +45,12 @@
       "seed": 202628
     },
     "direction_veto": {
-      "blocks": 59,
+      "blocks": 60,
       "evidence_class": "DESCRIPTIVE_PROSPECTIVE_UNCERTAINTY",
       "includes_zero": true,
       "interval95_gbp_mwh": [
-        -1.011108856277748,
-        0.5763947093124953
+        -1.0027576398427704,
+        0.5792519290836117
       ],
       "method": "paired_UTC_day_block_bootstrap",
       "paired_gain_positive_means_challenger_better": true,
@@ -62,12 +62,12 @@
   "first_target_utc": "2026-10-10T00:00:00+00:00",
   "last_48_scored": {
     "mae_gbp_mwh": {
-      "consensus": 31.254437934027777,
-      "direction_veto": 30.374583333333334,
-      "previous_day": 30.374583333333334
+      "consensus": 31.973967013888892,
+      "direction_veto": 30.809791666666666,
+      "previous_day": 30.809791666666666
     },
     "mean_paired_gain_vs_previous_day_gbp_mwh": {
-      "consensus": -0.8798546006944458,
+      "consensus": -1.1641753472222238,
       "direction_veto": 0.0
     },
     "p95_abs_error_gbp_mwh": {
@@ -77,16 +77,16 @@
     },
     "rows": 48,
     "signed_bias_gbp_mwh": {
-      "consensus": -25.50907769097222,
-      "direction_veto": -26.68625,
-      "previous_day": -26.68625
+      "consensus": -24.48704861111111,
+      "direction_veto": -25.948541666666667,
+      "previous_day": -25.948541666666667
     },
     "win_rate_vs_previous_day": {
       "consensus": 0.0625,
       "direction_veto": 0.0
     }
   },
-  "latest_target_utc": "2026-12-07T23:30:00+00:00",
+  "latest_target_utc": "2026-12-08T00:00:00+00:00",
   "review_mature": true,
   "review_maturity_rows": 336,
   "schema": "gb-power-v28-shadow-1"
