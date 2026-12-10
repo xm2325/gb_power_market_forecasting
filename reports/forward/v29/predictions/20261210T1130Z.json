@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 85,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 7,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "3438767a5ce3eb782fae86a989c622f6e4ced876",
+  "decision_time_utc": "2026-12-10T09:29:38.881146+00:00",
+  "effective_lead_minutes": 120.3519809,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 173.84,
+    "ridge_consensus": 147.7677323214352,
+    "ridge_delay_safe": 147.7677323214352,
+    "ridge_direction_veto": 147.7677323214352
+  },
+  "freeze_completed_utc": "2026-12-10T09:29:44.472611+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "48514891663",
+  "input_end_exclusive_utc": "2026-12-10T07:30:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 29.6480191,
+  "neso_selected_publication_utc": "2026-12-10T09:00:00+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "55987248b654518ed07c9a08dfb671afb68a0ebe5487e8abb39b4b37ef4e7cdc",
+    "elexon_snapshot_sha256": "f80549f3c47966a85278f841614cd797f8c8135626865f49501fe15799aafe4e",
+    "neso_manifest_sha256": "d9a36a51608a07317c49a7b64d0fbe600f5b22db8809b834699d7b18f4c01921",
+    "neso_snapshot_sha256": "02dcbe63f68d751df9e844a5ea87401bd425261aa8b5292c099472b65399f913"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-10T11:30:00+00:00"
+}
