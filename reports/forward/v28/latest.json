@@ -1,43 +1,44 @@
 {
   "alerts": [
-    "CONSENSUS_TRAILS_PREVIOUS_DAY_48_ROWS"
+    "CONSENSUS_TRAILS_PREVIOUS_DAY_48_ROWS",
+    "DIRECTION_VETO_TRAILS_PREVIOUS_DAY_48_ROWS"
   ],
   "all": {
     "mae_gbp_mwh": {
-      "consensus": 32.5747076679833,
-      "direction_veto": 32.46138434745184,
-      "previous_day": 32.16285478928256
+      "consensus": 32.57399904031699,
+      "direction_veto": 32.46071577751636,
+      "previous_day": 32.16229174411138
     },
     "mean_paired_gain_vs_previous_day_gbp_mwh": {
-      "consensus": -0.4118528787007317,
-      "direction_veto": -0.2985295581692763
+      "consensus": -0.4117072962056095,
+      "direction_veto": -0.2984240334049888
     },
     "p95_abs_error_gbp_mwh": {
-      "consensus": 100.05150000000006,
-      "direction_veto": 100.32750000000001,
-      "previous_day": 102.74150000000002
+      "consensus": 100.02599999999997,
+      "direction_veto": 100.32,
+      "previous_day": 102.73599999999999
     },
-    "rows": 2828,
+    "rows": 2829,
     "signed_bias_gbp_mwh": {
-      "consensus": -0.23870165461068177,
-      "direction_veto": -1.208859803617682,
-      "previous_day": -1.0332708628005662
+      "consensus": -0.24942321641534385,
+      "direction_veto": -1.2192384321777325,
+      "previous_day": -1.0437115588547192
     },
     "win_rate_vs_previous_day": {
-      "consensus": 0.25176803394625175,
-      "direction_veto": 0.12871287128712872
+      "consensus": 0.25167903852951573,
+      "direction_veto": 0.12866737363025804
     }
   },
   "automatic_promotion": false,
   "claim_boundary": "Prospective scores only if prediction Git commit preceded target. This report is not a trading-PnL claim.",
   "daily_block_uncertainty": {
     "consensus": {
-      "blocks": 63,
+      "blocks": 64,
       "evidence_class": "DESCRIPTIVE_PROSPECTIVE_UNCERTAINTY",
       "includes_zero": true,
       "interval95_gbp_mwh": [
-        -1.4379132576306712,
-        0.7654006174367154
+        -1.4715403691289621,
+        0.7599260153227746
       ],
       "method": "paired_UTC_day_block_bootstrap",
       "paired_gain_positive_means_challenger_better": true,
@@ -45,12 +46,12 @@
       "seed": 202628
     },
     "direction_veto": {
-      "blocks": 63,
+      "blocks": 64,
       "evidence_class": "DESCRIPTIVE_PROSPECTIVE_UNCERTAINTY",
       "includes_zero": true,
       "interval95_gbp_mwh": [
-        -0.993370695178155,
-        0.4307499902004598
+        -0.9940132138642876,
+        0.44219997734649685
       ],
       "method": "paired_UTC_day_block_bootstrap",
       "paired_gain_positive_means_challenger_better": true,
@@ -62,31 +63,31 @@
   "first_target_utc": "2026-10-10T00:00:00+00:00",
   "last_48_scored": {
     "mae_gbp_mwh": {
-      "consensus": 19.39371527777777,
-      "direction_veto": 18.18743055555555,
-      "previous_day": 18.300624999999993
+      "consensus": 19.69196180555555,
+      "direction_veto": 18.48567708333333,
+      "previous_day": 18.11229166666666
     },
     "mean_paired_gain_vs_previous_day_gbp_mwh": {
-      "consensus": -1.0930902777777776,
-      "direction_veto": 0.11319444444444393
+      "consensus": -1.5796701388888883,
+      "direction_veto": -0.37338541666666697
     },
     "p95_abs_error_gbp_mwh": {
       "consensus": 38.100916666666656,
       "direction_veto": 38.100916666666656,
-      "previous_day": 35.782999999999994
+      "previous_day": 35.2925
     },
     "rows": 48,
     "signed_bias_gbp_mwh": {
-      "consensus": -17.999687499999993,
-      "direction_veto": -16.793402777777775,
-      "previous_day": -12.878541666666663
+      "consensus": -18.975190972222215,
+      "direction_veto": -17.768906249999997,
+      "previous_day": -14.340624999999998
     },
     "win_rate_vs_previous_day": {
-      "consensus": 0.125,
-      "direction_veto": 0.125
+      "consensus": 0.10416666666666667,
+      "direction_veto": 0.10416666666666667
     }
   },
-  "latest_target_utc": "2026-12-11T23:30:00+00:00",
+  "latest_target_utc": "2026-12-12T00:00:00+00:00",
   "review_mature": true,
   "review_maturity_rows": 336,
   "schema": "gb-power-v28-shadow-1"
