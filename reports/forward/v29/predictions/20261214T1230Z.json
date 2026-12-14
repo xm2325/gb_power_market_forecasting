@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 80,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 6,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "c2505bb81ad643d43a2e1f521813ec0a80112adb",
+  "decision_time_utc": "2026-12-14T10:27:28.072092+00:00",
+  "effective_lead_minutes": 122.53213179999999,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 158.49,
+    "ridge_consensus": 118.89437267500958,
+    "ridge_delay_safe": 118.89437267500958,
+    "ridge_direction_veto": 118.89437267500958
+  },
+  "freeze_completed_utc": "2026-12-14T10:27:31.486476+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "49264952821",
+  "input_end_exclusive_utc": "2026-12-14T08:30:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 27.601201533333334,
+  "neso_selected_publication_utc": "2026-12-14T09:59:52+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "ad134b1c298da2ec6f7145cbf04e4359353cb929e1d3b978187e27705e0112ce",
+    "elexon_snapshot_sha256": "e6960374875dc931e753e6bc40e0d42a795ac981dfa508a7e3bc9510ef8f9ed3",
+    "neso_manifest_sha256": "db8bbb3768d9d20c5fb1362fb031a232e1fdc9986ea654b9eeb755d52ce476de",
+    "neso_snapshot_sha256": "d485924bb4e43684de358f130efe5bb9a0a46f20164f5ce930a2a3da9277721a"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-14T12:30:00+00:00"
+}
