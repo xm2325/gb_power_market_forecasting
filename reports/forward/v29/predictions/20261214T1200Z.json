@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 80,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 6,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "90601ca410dec2b0092bd1579e089f77c5c8d26a",
+  "decision_time_utc": "2026-12-14T09:33:20.718043+00:00",
+  "effective_lead_minutes": 146.65469928333331,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 151.38,
+    "ridge_consensus": 128.20030819643432,
+    "ridge_delay_safe": 128.20030819643432,
+    "ridge_direction_veto": 128.20030819643432
+  },
+  "freeze_completed_utc": "2026-12-14T09:33:25.931926+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "49255252472",
+  "input_end_exclusive_utc": "2026-12-14T08:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 33.46196738333334,
+  "neso_selected_publication_utc": "2026-12-14T08:59:53+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "8848f821adb20b97c0ccc6ec009ebcedb307e0a7315ad9754aca79c3da264f85",
+    "elexon_snapshot_sha256": "16e9be28a772257a5e34af97d279a7949e2fe34003d572ca29e92e8a5d8cc9a8",
+    "neso_manifest_sha256": "f1ece6de28b9906ba9153d41704bafcf7ed84f18c94f3254724f36d0e204d943",
+    "neso_snapshot_sha256": "44bc42ffb5c3659ff998d8a7c2268043c41cfd221dc5d283e8149514dfeb6300"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-14T12:00:00+00:00"
+}
