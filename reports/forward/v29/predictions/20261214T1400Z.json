@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 79,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 6,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "2e8baf8a7c9c92513d31abccfc63ae4cbea330f2",
+  "decision_time_utc": "2026-12-14T11:52:40.303365+00:00",
+  "effective_lead_minutes": 127.32827725,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 151.41,
+    "ridge_consensus": 131.52516138599265,
+    "ridge_delay_safe": 131.52516138599265,
+    "ridge_direction_veto": 131.52516138599265
+  },
+  "freeze_completed_utc": "2026-12-14T11:52:44.576629+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "49279804449",
+  "input_end_exclusive_utc": "2026-12-14T10:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 53.571722750000006,
+  "neso_selected_publication_utc": "2026-12-14T10:59:06+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "8c5b32856c282fa7c066bb10a708e2cb7b71748e4d1546f038e9f9948ebc212e",
+    "elexon_snapshot_sha256": "68c474830f1b4d58d7beab3e1e070966574f940798fc934ef07dcdc93e7d59a9",
+    "neso_manifest_sha256": "2bb4b8c5545ecc820cb069041a7676314950bdfa87b717b42d5917c8624fbe3b",
+    "neso_snapshot_sha256": "8060e3e8e6738f392ebe16fb2dc421aea0cb1da74afa583e0384138e01645b5a"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-14T14:00:00+00:00"
+}
