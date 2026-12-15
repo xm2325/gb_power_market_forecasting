@@ -2,28 +2,28 @@
   "alerts": [],
   "all": {
     "mae_gbp_mwh": {
-      "consensus": 31.966059415743597,
-      "direction_veto": 31.84082472338003,
-      "previous_day": 31.544000446838798
+      "consensus": 31.958161090912846,
+      "direction_veto": 31.832968018586616,
+      "previous_day": 31.53624238753443
     },
     "mean_paired_gain_vs_previous_day_gbp_mwh": {
-      "consensus": -0.42205896890481037,
-      "direction_veto": -0.2968242765412389
+      "consensus": -0.42191870337842124,
+      "direction_veto": -0.2967256310521923
     },
     "p95_abs_error_gbp_mwh": {
-      "consensus": 98.00649999999999,
-      "direction_veto": 98.12050000000002,
-      "previous_day": 100.05150000000006
+      "consensus": 98.006,
+      "direction_veto": 98.11199999999998,
+      "previous_day": 100.02599999999997
     },
-    "rows": 3008,
+    "rows": 3009,
     "signed_bias_gbp_mwh": {
-      "consensus": 0.006553687365134861,
-      "direction_veto": -0.8547750802185747,
-      "previous_day": -0.6461070478723402
+      "consensus": 0.0038263514770106124,
+      "direction_veto": -0.8572161652700141,
+      "previous_day": -0.6486174808906611
     },
     "win_rate_vs_previous_day": {
-      "consensus": 0.24700797872340424,
-      "direction_veto": 0.12632978723404256
+      "consensus": 0.24692588899966766,
+      "direction_veto": 0.12628780325689598
     }
   },
   "automatic_promotion": false,
@@ -34,8 +34,8 @@
       "evidence_class": "DESCRIPTIVE_PROSPECTIVE_UNCERTAINTY",
       "includes_zero": true,
       "interval95_gbp_mwh": [
-        -1.428768399030329,
-        0.7589341358625736
+        -1.4264683967445841,
+        0.7586918137193467
       ],
       "method": "paired_UTC_day_block_bootstrap",
       "paired_gain_positive_means_challenger_better": true,
@@ -47,8 +47,8 @@
       "evidence_class": "DESCRIPTIVE_PROSPECTIVE_UNCERTAINTY",
       "includes_zero": true,
       "interval95_gbp_mwh": [
-        -0.9454008977192199,
-        0.4491208205544606
+        -0.9450966851406134,
+        0.4489661441385788
       ],
       "method": "paired_UTC_day_block_bootstrap",
       "paired_gain_positive_means_challenger_better": true,
@@ -60,31 +60,31 @@
   "first_target_utc": "2026-10-10T00:00:00+00:00",
   "last_48_scored": {
     "mae_gbp_mwh": {
-      "consensus": 7.435078124999998,
-      "direction_veto": 7.509997829861109,
-      "previous_day": 8.312291666666665
+      "consensus": 7.295985243055553,
+      "direction_veto": 7.370904947916665,
+      "previous_day": 8.066666666666666
     },
     "mean_paired_gain_vs_previous_day_gbp_mwh": {
-      "consensus": 0.8772135416666679,
-      "direction_veto": 0.8022938368055564
+      "consensus": 0.7706814236111125,
+      "direction_veto": 0.6957617187500009
     },
     "p95_abs_error_gbp_mwh": {
       "consensus": 17.926041666666663,
       "direction_veto": 18.832499999999992,
-      "previous_day": 19.50999999999999
+      "previous_day": 18.832499999999992
     },
     "rows": 48,
     "signed_bias_gbp_mwh": {
-      "consensus": 2.854301215277779,
-      "direction_veto": 3.0187304687500007,
-      "previous_day": 4.5097916666666675
+      "consensus": 2.373541666666669,
+      "direction_veto": 2.537970920138891,
+      "previous_day": 3.9225000000000017
     },
     "win_rate_vs_previous_day": {
-      "consensus": 0.3333333333333333,
-      "direction_veto": 0.25
+      "consensus": 0.3125,
+      "direction_veto": 0.22916666666666666
     }
   },
-  "latest_target_utc": "2026-12-15T20:30:00+00:00",
+  "latest_target_utc": "2026-12-15T21:00:00+00:00",
   "review_mature": true,
   "review_maturity_rows": 336,
   "schema": "gb-power-v28-shadow-1"
