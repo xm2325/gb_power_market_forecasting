@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": -52.451305878426666,
+    "consensus_adjustment": 19.486601200580232,
+    "long_mean": 28.96457282178097,
+    "long_n": 93,
+    "reason": "FROZEN_RIDGE_DIRECTION_VETO",
+    "short_mean": 19.486601200580232,
+    "short_n": 12,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "a013131045b5b7bc96951d29baea199223398ca5",
+  "decision_time_utc": "2026-12-19T00:37:02.154539+00:00",
+  "effective_lead_minutes": 142.96409101666669,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 132.37,
+    "ridge_consensus": 84.33190460946409,
+    "ridge_delay_safe": 64.84530340888386,
+    "ridge_direction_veto": 64.84530340888386
+  },
+  "freeze_completed_utc": "2026-12-19T00:37:11.086076+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "50419251021",
+  "input_end_exclusive_utc": "2026-12-18T23:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 37.38590898333334,
+  "neso_selected_publication_utc": "2026-12-18T23:59:39+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "d84159028b88b4e2daef9eee632fa0bdce55ee064b6ed3cc9344901e2572cdb6",
+    "elexon_snapshot_sha256": "78654e2563549f24171fb296879b05c6deb831a98f3654a2c275a0fe5eb089e9",
+    "neso_manifest_sha256": "07be1773958942618bab7f17756e3faefc63578d1fea9f71f43bce35715d7937",
+    "neso_snapshot_sha256": "87d62a182d8521f9efcdde50bec83680fdfc25899a0393966e2c7fab5dcf9a48"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-19T03:00:00+00:00"
+}
