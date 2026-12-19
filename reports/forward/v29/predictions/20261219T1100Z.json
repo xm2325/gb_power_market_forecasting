@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": 23.296651284091187,
+    "long_n": 93,
+    "reason": "DISAGREEMENT_FALLBACK_RIDGE",
+    "short_mean": -18.038590051514586,
+    "short_n": 11,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "cf31a61ba67a9fe4c1c4fcd4bc84b11f623d5730",
+  "decision_time_utc": "2026-12-19T08:52:08.012769+00:00",
+  "effective_lead_minutes": 127.86645385,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 157.4,
+    "ridge_consensus": 113.78978726395874,
+    "ridge_delay_safe": 113.78978726395874,
+    "ridge_direction_veto": 113.78978726395874
+  },
+  "freeze_completed_utc": "2026-12-19T08:52:19.815816+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "50467414230",
+  "input_end_exclusive_utc": "2026-12-19T07:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 52.83354615,
+  "neso_selected_publication_utc": "2026-12-19T07:59:18+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "f049bcf37cbeb4a41070413417896c77cb93999f51969ad17e2155c17131b82c",
+    "elexon_snapshot_sha256": "c6153e23bc6dadcce9b570abfc8ce1b67a08831a0f336451882187f870c629a0",
+    "neso_manifest_sha256": "7838c525282955743d34b5d9569f4324aaaca66ec71d02a104241532da18b459",
+    "neso_snapshot_sha256": "abc049a7583a46117c9141fa8aee5500ddb09aea5f844af2dd1b286618cd85d0"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-19T11:00:00+00:00"
+}
