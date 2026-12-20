@@ -1,0 +1,40 @@
+{
+  "assumed_min_post_period_delay_minutes": 90,
+  "automatic_promotion": false,
+  "code_commit_sha": "f41a69463ca440c3b51a339359611d9471b9f82f",
+  "decision_time_utc": "2026-12-20T00:33:17.712444+00:00",
+  "diagnostic": {
+    "consensus_correction_gbp_mwh": 0.0,
+    "consensus_reason": "RESIDUAL_SIGN_DISAGREEMENT",
+    "direction_anchor_delta_gbp_mwh": null,
+    "direction_veto_correction_gbp_mwh": 0.0,
+    "long_history_rows": 96,
+    "long_residual_mean_gbp_mwh": -5.87125,
+    "short_history_rows": 12,
+    "short_residual_mean_gbp_mwh": 33.35916666666667,
+    "veto_reason": "RESIDUAL_SIGN_DISAGREEMENT"
+  },
+  "effective_lead_minutes": 146.7047926,
+  "evidence_class": "PRETARGET_SHADOW_FORECAST_NO_REALIZED_TARGET",
+  "forecast_gbp_mwh": {
+    "consensus": 43.49,
+    "direction_veto": 43.49,
+    "previous_day": 43.49
+  },
+  "freeze_completed_utc": "2026-12-20T00:33:18.085918+00:00",
+  "github_run_id": "50559854856",
+  "minimum_lead_minutes": 120,
+  "price_input_end_exclusive_utc": "2026-12-19T23:00:00+00:00",
+  "schema": "gb-power-v28-shadow-1",
+  "settlement_date": "2026-12-20",
+  "settlement_period": 7,
+  "source": {
+    "download_manifest_sha256": "abba1795730958706b35399498d86295d8e572a349eab35fec7b7a5e5ef56e3c",
+    "price_input_end_exclusive_utc": "2026-12-19T23:00:00+00:00",
+    "reference_parquet_sha256": "b434679fe85ed128e9245ddfbe0e4854869e327a4c08d5456266382bbc934652",
+    "source_snapshot_observed_before_prediction": true,
+    "source_snapshot_reconstruction_not_used": true
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-20T03:00:00+00:00"
+}
