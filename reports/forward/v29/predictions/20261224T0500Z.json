@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": 14.158427723937974,
+    "long_n": 92,
+    "reason": "DISAGREEMENT_FALLBACK_RIDGE",
+    "short_mean": -42.525520347561105,
+    "short_n": 12,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "d895c511ea4484512346bceba9853fff858f8693",
+  "decision_time_utc": "2026-12-24T02:51:27.851358+00:00",
+  "effective_lead_minutes": 128.5358107,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 139.54,
+    "ridge_consensus": 40.02655574799307,
+    "ridge_delay_safe": 40.02655574799307,
+    "ridge_direction_veto": 40.02655574799307
+  },
+  "freeze_completed_utc": "2026-12-24T02:51:34.293150+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "51495049874",
+  "input_end_exclusive_utc": "2026-12-24T01:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 50.3641893,
+  "neso_selected_publication_utc": "2026-12-24T02:01:06+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "745d7dad6af635f3f5605a96a1082b743ceba818efad4d05a5b15f7d9b86af0b",
+    "elexon_snapshot_sha256": "e5cba6d1700d1e52e268b6461bdd0f271352eee7dfcd294048b78a8352884b84",
+    "neso_manifest_sha256": "60a3c3ec2c83f989596566298a6fccc64930b7ab61cbcb09d31914d0a2c703e6",
+    "neso_snapshot_sha256": "6c7f0fdff2ecb594a19a924031f2e25c02c9dd6f6f800985031212d402cdae53"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-24T05:00:00+00:00"
+}
