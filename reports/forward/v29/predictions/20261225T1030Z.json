@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": -0.8622780261043077,
+    "long_n": 92,
+    "reason": "DISAGREEMENT_FALLBACK_RIDGE",
+    "short_mean": 0.5515275195906142,
+    "short_n": 11,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "78543a3eeaadd98da87b648ba2e81643ab43a1f4",
+  "decision_time_utc": "2026-12-25T08:25:31.554327+00:00",
+  "effective_lead_minutes": 124.47409455,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 115.62000000000002,
+    "ridge_consensus": 66.87080830461728,
+    "ridge_delay_safe": 66.87080830461728,
+    "ridge_direction_veto": 66.87080830461728
+  },
+  "freeze_completed_utc": "2026-12-25T08:25:40.655177+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "51754843812",
+  "input_end_exclusive_utc": "2026-12-25T06:30:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 86.55923878333333,
+  "neso_selected_publication_utc": "2026-12-25T06:58:58+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "2842cdde14df591e28bee5b0a817f616cb719bd6fb90c248d215a5493786a2e1",
+    "elexon_snapshot_sha256": "6d87a525bb9852e3205b34777a6a9bf2fa0fd8a383426cd3c71919607e535f4a",
+    "neso_manifest_sha256": "2076d2edd5c083c06003e310b99b73ecf7e391b531515c23336353c8c47daf8d",
+    "neso_snapshot_sha256": "528eed0e6fe62374847cef0648f21d58a6d8709157b2968a1726998a4eb09d59"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-25T10:30:00+00:00"
+}
