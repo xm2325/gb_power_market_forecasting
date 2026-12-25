@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": 2.9545608192721553,
+    "long_n": 92,
+    "reason": "DISAGREEMENT_FALLBACK_RIDGE",
+    "short_mean": -5.627853398174845,
+    "short_n": 12,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "4b8804888af676e7625e7c0cdbf7b2bb7d45eb5a",
+  "decision_time_utc": "2026-12-25T01:51:45.060834+00:00",
+  "effective_lead_minutes": 128.2489861,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 4.17,
+    "ridge_consensus": 57.4535431811571,
+    "ridge_delay_safe": 57.4535431811571,
+    "ridge_direction_veto": 57.4535431811571
+  },
+  "freeze_completed_utc": "2026-12-25T01:51:54.088373+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "51704756747",
+  "input_end_exclusive_utc": "2026-12-25T00:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 51.2510139,
+  "neso_selected_publication_utc": "2026-12-25T01:00:30+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "94ea896280812dcef66b1a9f083ee96e3b92a693b1c81b2dbd9bb90fef6c1c3c",
+    "elexon_snapshot_sha256": "575984b014a50198fd6dc11cb03285ef20e1e1a4a8fca11e35c2089cc8c35102",
+    "neso_manifest_sha256": "f9ffce54061701a7e9b6a3fd9621f46b5dd972d7acf2f75f1cd7ae3d8d224e5b",
+    "neso_snapshot_sha256": "9683555bb48caacd0455abc5b5cd3441abaece03ba36fedd4a4cfaef6ca7b0dd"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-25T04:00:00+00:00"
+}
