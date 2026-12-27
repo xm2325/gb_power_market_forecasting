@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 37,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 1,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "4fa1e1083de5509914a18ab421787def78fb01a1",
+  "decision_time_utc": "2026-12-27T02:39:36.485042+00:00",
+  "effective_lead_minutes": 140.39191596666666,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 46.7,
+    "ridge_consensus": 38.902304606345865,
+    "ridge_delay_safe": 38.902304606345865,
+    "ridge_direction_veto": 38.902304606345865
+  },
+  "freeze_completed_utc": "2026-12-27T02:39:38.697835+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "52045560455",
+  "input_end_exclusive_utc": "2026-12-27T01:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 39.791417366666664,
+  "neso_selected_publication_utc": "2026-12-27T01:59:49+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "47c2f0676864b1e16cc09811185d298fd2c1827c7c618d90b946e845dcddf6af",
+    "elexon_snapshot_sha256": "a29368299716fa30656143a8ae6792cad69f663e6b9452c26106e1daa71a9cca",
+    "neso_manifest_sha256": "78e6839613bbc7fba90e04284dd4270b916ee6ac30cbe7cf86da938a7a565460",
+    "neso_snapshot_sha256": "92398d60347572d75773a3d979d8edf07f2b548ae820f57cfce80842e54ddb71"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-27T05:00:00+00:00"
+}
