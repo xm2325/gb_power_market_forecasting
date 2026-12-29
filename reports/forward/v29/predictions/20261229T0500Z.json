@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 8,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 1,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "b7b7ed18e60ef66e579d953cd58f7b5569a1ed30",
+  "decision_time_utc": "2026-12-29T02:37:47.741580+00:00",
+  "effective_lead_minutes": 142.204307,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": -1.04,
+    "ridge_consensus": 37.685151527864846,
+    "ridge_delay_safe": 37.685151527864846,
+    "ridge_direction_veto": 37.685151527864846
+  },
+  "freeze_completed_utc": "2026-12-29T02:37:49.097545+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "52434423326",
+  "input_end_exclusive_utc": "2026-12-29T01:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 37.212359666666664,
+  "neso_selected_publication_utc": "2026-12-29T02:00:35+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "a9cf9415ab9effa7edcf366843d00a27345bbbe5698c69a9b64a2a924fb8b53b",
+    "elexon_snapshot_sha256": "3dbc84a29df0bb75f067f85f043938af817ab46ede1dce96aa46e88450e081d5",
+    "neso_manifest_sha256": "3d32618d962b35008cf25e68b6327b81956a62fac065ac1f5fd4f484d0eed428",
+    "neso_snapshot_sha256": "2f73b326a23ceb7454a56337189f7ee0407fd51c87fe4694098fd56158755168"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-29T05:00:00+00:00"
+}
