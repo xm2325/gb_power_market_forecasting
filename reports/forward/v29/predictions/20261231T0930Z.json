@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 7,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 1,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "cbbb98ddfde307276d273a5d3c9538e0bdb969db",
+  "decision_time_utc": "2026-12-31T07:28:16.139998+00:00",
+  "effective_lead_minutes": 121.73100003333334,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 138.02,
+    "ridge_consensus": 73.13053814038635,
+    "ridge_delay_safe": 73.13053814038635,
+    "ridge_direction_veto": 73.13053814038635
+  },
+  "freeze_completed_utc": "2026-12-31T07:28:17.479468+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "52923528943",
+  "input_end_exclusive_utc": "2026-12-31T05:30:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 27.3023333,
+  "neso_selected_publication_utc": "2026-12-31T07:00:58+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "f395ad4fa13d1bbf08f3134870b0df353871702af14114ebb9bc40edb1f5c01f",
+    "elexon_snapshot_sha256": "5cd2dfceae11d8bb40393c7e1b67cd81b953e14cf0077fd1e761e3868d9ac722",
+    "neso_manifest_sha256": "25f34d104b56bc79853c602f60b1c1cbb09218570a7358e6ede52f38c42561a6",
+    "neso_snapshot_sha256": "fae8c573e43a3531b71db82fd9fbd838b9f22995e6c19772e93eee28651d78da"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2026-12-31T09:30:00+00:00"
+}
