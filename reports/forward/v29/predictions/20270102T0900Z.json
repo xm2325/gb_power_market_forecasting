@@ -1,0 +1,43 @@
+{
+  "adjustment": {
+    "anchor_delta": null,
+    "consensus_adjustment": 0.0,
+    "long_mean": null,
+    "long_n": 7,
+    "reason": "WAIT_FOR_GENUINE_PRETARGET_SCORES",
+    "short_mean": null,
+    "short_n": 1,
+    "veto_adjustment": 0.0
+  },
+  "assumed_price_availability_delay_after_period_end_minutes": 90,
+  "claim_boundary": "Original 2h frozen coefficients with conservative delayed price features; not an exact replay of v0.20/v0.27. Forward labels not used to issue this forecast.",
+  "code_commit_sha": "51db195226861175441d9ed8a63c0ca7c1631620",
+  "decision_time_utc": "2027-01-02T06:48:58.210338+00:00",
+  "effective_lead_minutes": 131.0298277,
+  "evidence_class": "LIVE_FORWARD_FROZEN_WEIGHTS_DELAY_SAFE_FEATURES",
+  "forecast_gbp_mwh": {
+    "previous_day": 130.84,
+    "ridge_consensus": 105.97023838586459,
+    "ridge_delay_safe": 105.97023838586459,
+    "ridge_direction_veto": 105.97023838586459
+  },
+  "freeze_completed_utc": "2027-01-02T06:48:59.262027+00:00",
+  "frozen_v20_model_state_sha256": "e9952aa88ca56b85f4d595bfe918cdc589ac0048d717d3fb3d9210361eb18918",
+  "github_run_id": "53262251725",
+  "input_end_exclusive_utc": "2027-01-02T05:00:00+00:00",
+  "model_weights_changed": false,
+  "neso_forecast_age_minutes": 49.3701723,
+  "neso_selected_publication_utc": "2027-01-02T05:59:36+00:00",
+  "nominal_model_horizon_minutes": 120,
+  "price_feature_semantics_changed_for_availability": true,
+  "promotion_eligible": false,
+  "schema": "gb-power-v29-frozen-ridge-shadow-v1",
+  "source": {
+    "elexon_manifest_sha256": "a97c6ace1523a7009e3821e216dfe2fd5e1b34de5ede77d9aabec432668d118b",
+    "elexon_snapshot_sha256": "2afc580721e0592c0280338a4149c857ecca461edd05e5029816e955922a19d6",
+    "neso_manifest_sha256": "a0c79cf0e88d9faa0c035823b35f5bb197dda5b2e4a99b55c87097538dd427dd",
+    "neso_snapshot_sha256": "e26f7929d3851eeea568fef3413398244eb580ddce7f76845343f31a465a79ed"
+  },
+  "target_outcome_accessed": false,
+  "target_start_utc": "2027-01-02T09:00:00+00:00"
+}
